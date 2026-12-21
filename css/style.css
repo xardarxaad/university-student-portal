@@ -323,3 +323,24 @@ body {
         font-size: 24px;
     }
 }
+/* Accessibility improvements */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible {
+    outline: 3px solid #2563eb;
+    outline-offset: 3px;
+}
+
+a {
+    transition: color 0.2s ease;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        transition-duration: 0.01ms !important;
+        animation-duration: 0.01ms !important;
+    }
+}
