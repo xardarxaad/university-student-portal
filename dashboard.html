@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>Student Dashboard</title>
+
+</head>
+
+
+<body>
+
+
+<center>
+
+
+<h1>Institute of Space Technology</h1>
+
+
+<h2>Student Dashboard</h2>
+
+
+<h3 id="studentData"></h3>
+
+
+
+<button>Academic</button>
+
+<button>Transcript</button>
+
+<button>Scholarship</button>
+
+<button>Societies</button>
+
+
+
+</center>
+
+
+
+<script>
+
+let phone = localStorage.getItem("studentPhone");
+
+
+document.getElementById("studentData").innerHTML =
+"Student Phone: " + phone;
+
+
+</script>
+
+
+
+</body>
+
+</html>
