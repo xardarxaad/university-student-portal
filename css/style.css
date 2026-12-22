@@ -429,3 +429,17 @@ a {
 .timetable th {
     text-align: center;
 }
+@media (max-width: 600px) {
+    .timetable-heading h1 {
+        font-size: 24px;
+    }
+
+    .timetable-card {
+        padding: 10px;
+    }
+
+    .timetable th,
+    .timetable td {
+        padding: 12px;
+    }
+}
