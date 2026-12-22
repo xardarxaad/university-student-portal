@@ -344,3 +344,68 @@ a {
         animation-duration: 0.01ms !important;
     }
 }
+/* Class Timetable Page */
+
+.timetable-container {
+    max-width: 1100px;
+    margin: 40px auto;
+    padding: 20px;
+}
+
+.timetable-heading {
+    margin-bottom: 25px;
+}
+
+.timetable-heading h1 {
+    color: #1e3a8a;
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+.timetable-heading p {
+    color: #666;
+    font-size: 16px;
+}
+
+.timetable-card {
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    overflow-x: auto;
+}
+
+.timetable {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+.timetable th {
+    background-color: #1e3a8a;
+    color: white;
+    padding: 15px;
+}
+
+.timetable td {
+    padding: 15px;
+    border-bottom: 1px solid #ddd;
+}
+
+.timetable tbody tr:nth-child(even) {
+    background-color: #f4f7fc;
+}
+
+.timetable tbody tr:hover {
+    background-color: #e0eaff;
+}
+
+@media (max-width: 768px) {
+    .timetable-container {
+        padding: 12px;
+    }
+
+    .timetable {
+        min-width: 650px;
+    }
+}
