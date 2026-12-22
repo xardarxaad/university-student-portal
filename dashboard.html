@@ -1,167 +1,64 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Student Dashboard | University Portal</title>
+    <title>Dashboard | Student Portal</title>
     <link rel="stylesheet" href="css/style.css">
 </head>
-
 <body>
 
     <header class="dashboard-header">
-
-        <div class="logo">
-            <h2>University Portal</h2>
-        </div>
+        <div class="logo">Student Portal</div>
 
         <nav class="navigation">
-            <a href="project.html">Home</a>
+            <a href="index.html">Home</a>
             <a href="dashboard.html" class="active">Dashboard</a>
             <a href="#">Courses</a>
             <a href="#">Results</a>
+            <a href="timetable.html">Timetable</a>
+            <a href="attendance.html">Attendance</a>
             <a href="#">Profile</a>
         </nav>
-
     </header>
 
     <main class="dashboard-container">
 
         <section class="welcome-section">
-            <h1>Student Dashboard</h1>
-            <p>Welcome back! Here's your academic overview.</p>
+            <h1>Welcome to Your Dashboard</h1>
+            <p>Manage your academic activities from one place.</p>
         </section>
 
-        <section class="profile-card">
+        <section class="dashboard-cards">
 
-            <div class="profile-image">
-                <img src="css/images/student.png" alt="Student Profile Picture">
+            <div class="dashboard-card">
+                <h2>My Courses</h2>
+                <p>View your enrolled courses and course information.</p>
+                <a href="#">View Courses</a>
             </div>
 
-            <div class="profile-info">
-
-                <h2>Muhammad Umair</h2>
-
-                <p><strong>Registration Number:</strong> CE-26-001</p>
-
-                <p><strong>Degree Program:</strong> BS Computer Engineering</p>
-
-                <p><strong>Department:</strong> Computer Engineering</p>
-
-                <p><strong>Batch:</strong> 2026</p>
-
-                <p><strong>Section:</strong> A</p>
-
-                <span class="status">Active Enrollment</span>
-
+            <div class="dashboard-card">
+                <h2>Results</h2>
+                <p>Check your academic results and performance.</p>
+                <a href="#">View Results</a>
             </div>
 
-        </section>
-
-        <section class="academic-section">
-
-            <h2>Academic Overview</h2>
-
-            <div class="summary-cards">
-
-                <div class="summary-card">
-                    <h3>Attendance</h3>
-                    <p>92%</p>
-
-                    <div class="progress-bar">
-                        <div class="progress attendance"></div>
-                    </div>
-                </div>
-
-                <div class="summary-card">
-                    <h3>GPA</h3>
-                    <p>3.65 / 4.00</p>
-
-                    <div class="progress-bar">
-                        <div class="progress gpa"></div>
-                    </div>
-                </div>
-
-                <div class="summary-card">
-                    <h3>Credit Progress</h3>
-                    <p>15 / 130 Credits</p>
-
-                    <div class="progress-bar">
-                        <div class="progress credits"></div>
-                    </div>
-                </div>
-
+            <div class="dashboard-card">
+                <h2>Class Timetable</h2>
+                <p>View your weekly class schedule.</p>
+                <a href="timetable.html">View Timetable</a>
             </div>
 
-        </section>
-
-        <section class="quick-links">
-
-            <h2>Student Services</h2>
-
-            <div class="services-grid">
-
-                <a href="#" class="service-card">
-                    <h3>My Profile</h3>
-                    <p>View your personal information.</p>
-                </a>
-
-                <a href="#" class="service-card">
-                    <h3>Current Enrollments</h3>
-                    <p>View your enrolled courses.</p>
-                </a>
-
-                <a href="#" class="service-card">
-                    <h3>Timetable</h3>
-                    <p>Check your class schedule.</p>
-                </a>
-
-                <a href="#" class="service-card">
-                    <h3>Plan of Study</h3>
-                    <p>Explore your academic plan.</p>
-                </a>
-
-                <a href="#" class="service-card">
-                    <h3>Financial Voucher</h3>
-                    <p>View your fee information.</p>
-                </a>
-
-                <a href="#" class="service-card">
-                    <h3>Society Application</h3>
-                    <p>Explore university societies.</p>
-                </a>
-
+            <div class="dashboard-card">
+                <h2>Attendance</h2>
+                <p>Check your overall and subject-wise attendance.</p>
+                <a href="attendance.html">View Attendance</a>
             </div>
 
-        </section>
-
-        <section class="announcements">
-
-            <h2>Recent Announcements</h2>
-
-            <div class="announcement-card">
-                <h3>Semester Updates</h3>
-                <p>
-                    Check your latest semester schedule
-                    and academic updates.
-                </p>
-            </div>
-
-            <div class="announcement-card">
-                <h3>Examination Notice</h3>
-                <p>
-                    Stay updated with upcoming examination
-                    dates and instructions.
-                </p>
-            </div>
-
-            <div class="announcement-card">
-                <h3>University News</h3>
-                <p>
-                    Visit the university portal regularly
-                    for important announcements.
-                </p>
+            <div class="dashboard-card">
+                <h2>My Profile</h2>
+                <p>View and manage your student profile.</p>
+                <a href="#">View Profile</a>
             </div>
 
         </section>
@@ -169,9 +66,8 @@
     </main>
 
     <footer class="dashboard-footer">
-        <p>&copy; 2026 University Student Portal. All Rights Reserved.</p>
+        <p>&copy; 2026 Student Portal. All rights reserved.</p>
     </footer>
 
 </body>
-
 </html>
