@@ -249,6 +249,142 @@ body {
     width: 11.54%;
     background-color: #e5a13b;
 }
+
+/* Attendance Section */
+.attendance-section {
+    margin-bottom: 35px;
+}
+
+.section-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.section-heading h2,
+.attendance-section h2 {
+    color: #142d4e;
+    font-size: 22px;
+}
+
+.attendance-status {
+    background-color: #d9f5e5;
+    color: #16834b;
+    border-radius: 20px;
+    padding: 7px 14px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.attendance-summary {
+    display: grid;
+    grid-template-columns: 220px 1fr;
+    gap: 18px;
+    margin-bottom: 18px;
+}
+
+.attendance-score,
+.attendance-progress {
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+.attendance-score {
+    padding: 22px;
+    border-left: 4px solid #28a66a;
+}
+
+.attendance-label,
+.attendance-detail {
+    color: #697789;
+    font-size: 13px;
+}
+
+.attendance-percentage {
+    color: #142d4e;
+    font-size: 34px;
+    font-weight: bold;
+    margin: 8px 0 5px;
+}
+
+.attendance-progress {
+    padding: 24px;
+}
+
+.attendance-progress-heading {
+    display: flex;
+    justify-content: space-between;
+    color: #536174;
+    font-size: 14px;
+}
+
+.attendance-progress-heading strong {
+    color: #16834b;
+}
+
+.attendance-progress p {
+    color: #697789;
+    font-size: 12px;
+    margin-top: 10px;
+}
+
+.attendance-table-wrapper {
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+    overflow-x: auto;
+}
+
+.attendance-table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 520px;
+}
+
+.attendance-table th,
+.attendance-table td {
+    text-align: left;
+    padding: 16px 20px;
+    border-bottom: 1px solid #edf1f5;
+    font-size: 14px;
+}
+
+.attendance-table th {
+    color: #697789;
+    background-color: #f8fafc;
+    font-size: 12px;
+    text-transform: uppercase;
+}
+
+.attendance-table td {
+    color: #536174;
+}
+
+.attendance-table tbody tr:last-child td {
+    border-bottom: 0;
+}
+
+.course-attendance {
+    display: inline-block;
+    min-width: 56px;
+    text-align: center;
+    border-radius: 20px;
+    padding: 6px 10px;
+    font-weight: bold;
+}
+
+.course-attendance.good {
+    background-color: #e4f3eb;
+    color: #16834b;
+}
+
+.course-attendance.excellent {
+    background-color: #dceaf5;
+    color: #2685c5;
+}
 /* Student Services */
 
 .quick-links {
@@ -298,6 +434,10 @@ body {
 @media (max-width: 768px) {
     .services-grid {
         grid-template-columns: repeat(2, 1fr);
+    }
+
+    .attendance-summary {
+        grid-template-columns: 1fr;
     }
 }
 
