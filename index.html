@@ -8,29 +8,34 @@
 </head>
 <body>
 
- 
+  <!-- LOGIN PAGE -->
   <div id="login">
     <div class="box">
       <div class="logo">U</div>
       <h1>My University</h1>
       <p>Student Portal</p>
-      <input id="phone" type="tel" placeholder="Phone number">
-      <input id="pass" type="password" placeholder="Password">
+      <input id="user" placeholder="Username (example: saad/zareen)">
+      <input id="pass" type="password" placeholder="Password (your roll number)">
       <label><input type="checkbox" onchange="pass.type = this.checked ? 'text' : 'password'"> Show password</label>
       <label><input type="checkbox" id="remember"> Remember me</label>
       <button onclick="login()">Log in</button>
-      <a href="#" onclick="alert('Demo password is 123456 unless you changed it.')">Forgot password?</a>
-      <small>Demo: 03001234567 / 123456</small>
+      <a href="#" onclick="alert('Your password is your roll number, unless you changed it in Settings.')">Forgot password?</a>
+      <div class="team">
+        <b>Project Creators</b><br>
+        Saad Zareen (Team Leader)<br>
+        Tayyaba Hussain (Member)<br>
+        Mohammad Umair Lashari (Member)
+      </div>
     </div>
   </div>
 
- 
+  <!-- PORTAL (hidden until login) -->
   <div id="portal" hidden>
     <header>
       <button onclick="menu.classList.toggle('open')">☰</button>
       <b>My University</b>
-      <input id="search" placeholder="Search course, teacher, notice, student" oninput="doSearch(this.value)">
-      <button onclick="show('Notifications')">🔔 4</button>
+      <input id="search" placeholder="Search course, teacher, announcement, student" oninput="doSearch(this.value)">
+      <button onclick="show('Announcements')">🔔</button>
       <button onclick="toggleTheme()">🌙 / ☀️</button>
     </header>
     <nav id="menu"></nav>
