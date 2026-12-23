@@ -1,60 +1,48 @@
 <!DOCTYPE html>
-<html>
-
+<html lang="en">
 <head>
-    <title>University Student Portal</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>University Student Portal</title>
+  <link rel="icon" href="logo.png">
+  <link rel="stylesheet" href="style.css">
 </head>
-
-
 <body>
 
-    <center>
+  <div id="login">
+    <div class="box">
+      <div class="logo"><img src="logo.png" alt="" onerror="this.remove()"></div>
+      <h1>My University</h1>
+      <p>Student Portal</p>
+      <input id="user" placeholder="Username (example: saadzareen)">
+      <input id="pass" type="password" placeholder="Password (your roll number)">
+      <label><input type="checkbox" onchange="pass.type = this.checked ? 'text' : 'password'"> Show password</label>
+      <label><input type="checkbox" id="remember"> Remember me</label>
+      <button onclick="login()">Log in</button>
+      <a href="#" onclick="alert('Your password is your roll number, unless you changed it in Settings.')">Forgot password?</a>
+      <div class="team">
+        <b>Project Creators</b><br>
+        Saad Zareen (Team Leader)<br>
+        Tayyaba Hussain (Member)<br>
+        Mohammad Umair Lashari (Member)
+      </div>
+    </div>
+  </div>
 
-        <img src="unilogo.png">
+  <div id="portal" hidden>
+    <header>
+      <button onclick="menu.classList.toggle('open')">☰</button>
+      <span class="logo small"><img src="logo.png" alt="" onerror="this.remove()"></span>
+      <b>My University</b>
+      <input id="search" placeholder="Search course, teacher, announcement, student" oninput="doSearch(this.value)">
+      <button onclick="show('Announcements')">🔔</button>
+      <button onclick="toggleTheme()">🌙 / ☀️</button>
+      <button onclick="logout()">Log Out</button>
+    </header>
+    <nav id="menu"></nav>
+    <main id="page"></main>
+  </div>
 
-        <h1>Institute of Space Technology</h1>
-
-        <h2>University Student Portal (UPS)</h2>
-
-        <h3>Student Login</h3>
-
-
-        <form id="loginForm">
-
-            <label>Phone Number</label>
-            <br>
-
-            <input type="text" id="phone" placeholder="Enter Phone Number">
-
-            <br><br>
-
-
-            <label>Password</label>
-            <br>
-
-            <input type="password" id="password" placeholder="Enter Password">
-
-            <br><br>
-
-
-            <button type="submit">Login</button>
-
-
-            <br><br>
-
-
-            <a href="#">Forgot Password?</a>
-
-
-        </form>
-
-
-    </center>
-
-
-<script src="script.js"></script>
-
-
+  <script src="script.js"></script>
 </body>
-
 </html>
