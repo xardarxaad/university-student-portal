@@ -11,7 +11,7 @@
   <!-- LOGIN PAGE -->
   <div id="login">
     <div class="box">
-      <div class="logo">U</div>
+      <div class="logo">U<img src="logo.png" alt="" onerror="this.remove()"></div>
       <h1>My University</h1>
       <p>Student Portal</p>
       <input id="user" placeholder="Username (example: saad/zareen)">
@@ -33,6 +33,7 @@
   <div id="portal" hidden>
     <header>
       <button onclick="menu.classList.toggle('open')">☰</button>
+      <span class="logo small">U<img src="logo.png" alt="" onerror="this.remove()"></span>
       <b>My University</b>
       <input id="search" placeholder="Search course, teacher, announcement, student" oninput="doSearch(this.value)">
       <button onclick="show('Announcements')">🔔</button>

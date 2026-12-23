@@ -1,55 +1,84 @@
-/* Colours: change them here and the whole site changes */
-:root { --bg:#eef3f2; --card:#ffffff; --text:#172a2a; --main:#0f5c56; --gold:#e0a526; --line:#cbdad7; }
-body.dark { --bg:#0e1a1a; --card:#172727; --text:#e6f0ee; --line:#2d4442; }
+/* ===== COLOURS: change them here and the whole site changes ===== */
+:root { --bg:#eef3f2; --card:#ffffff; --text:#172a2a; --main:#0f5c56; --dark:#0a423e; --gold:#e0a526; --line:#cbdad7; --shadow:0 2px 8px rgba(0,0,0,.12); }
+body.dark { --bg:#0e1a1a; --card:#172727; --text:#e6f0ee; --line:#2d4442; --shadow:0 2px 8px rgba(0,0,0,.5); }
 
+/* ===== BASIC ===== */
 * { box-sizing: border-box; }
 body { margin:0; font-family:"Segoe UI", Arial, sans-serif; background:var(--bg); color:var(--text); }
 [hidden] { display:none !important; }
-
-input, select, textarea { padding:9px; margin:4px 0; border:1px solid var(--line); border-radius:6px; background:var(--card); color:var(--text); max-width:100%; }
-button { padding:8px 14px; margin:2px; border:0; border-radius:6px; background:var(--main); color:#fff; cursor:pointer; }
 a { color:inherit; }
 
-/* Login */
-#login { min-height:100vh; display:flex; align-items:center; justify-content:center; background:var(--main); padding:16px; }
-.box { background:var(--card); padding:28px; border-radius:14px; width:320px; display:flex; flex-direction:column; text-align:center; border-top:8px solid var(--gold); }
-.box h1, .box p { margin:4px; }
-.box label { text-align:left; }
-.logo { width:64px; height:64px; margin:auto; border-radius:50%; background:var(--gold); font:bold 32px/64px Georgia; }
+input, select, textarea { padding:10px; margin:5px 0; border:1px solid var(--line); border-radius:8px; background:var(--card); color:var(--text); max-width:100%; font-size:15px; }
+input:focus, select:focus, textarea:focus { outline:2px solid var(--gold); border-color:var(--gold); }
+button { padding:9px 16px; margin:3px; border:0; border-radius:8px; background:var(--main); color:#fff; cursor:pointer; font-size:14px; transition:0.2s; }
+button:hover { background:var(--dark); transform:translateY(-1px); }
 
-/* Layout */
-header { display:flex; gap:8px; align-items:center; padding:10px; background:var(--main); color:#fff; border-bottom:4px solid var(--gold); }
-header input { flex:1; min-width:0; }
-nav { position:fixed; top:64px; bottom:0; width:200px; overflow-y:auto; background:var(--card); border-right:1px solid var(--line); }
-nav button { display:block; width:100%; margin:0; text-align:left; background:none; color:var(--text); border-radius:0; }
-nav button:hover, nav button.active { background:var(--gold); color:#000; }
-main { margin-left:200px; padding:20px; }
+/* ===== LOGO (used on login page and in the top bar) ===== */
+.logo { position:relative; width:80px; height:80px; margin:0 auto 8px; border-radius:50%; background:var(--gold); overflow:hidden; font:bold 40px/80px Georgia; color:#000; text-align:center; border:3px solid var(--card); box-shadow:var(--shadow); }
+.logo img { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; background:#fff; }
+.logo.small { width:38px; height:38px; margin:0; font-size:20px; line-height:38px; border-color:#fff; flex:none; }
 
-/* Content */
-.grid { display:grid; grid-template-columns:repeat(auto-fit, minmax(170px, 1fr)); gap:12px; margin-bottom:16px; }
-.card { background:var(--card); padding:14px; border-radius:10px; border-left:4px solid var(--gold); margin-bottom:10px; }
-.scroll { overflow-x:auto; }
-table { width:100%; border-collapse:collapse; background:var(--card); margin-bottom:16px; }
-th, td { padding:9px; border:1px solid var(--line); text-align:left; }
-progress { width:100%; accent-color:var(--main); }
-.photo { width:90px; height:90px; border-radius:50%; object-fit:cover; background:var(--gold); }
-#menu + main textarea { width:100%; }
+/* ===== LOGIN PAGE ===== */
+#login { min-height:100vh; display:flex; align-items:center; justify-content:center; padding:16px; background:linear-gradient(135deg, var(--dark), var(--main)); }
+.box { width:340px; padding:30px 28px; display:flex; flex-direction:column; text-align:center; background:var(--card); border-radius:16px; border-top:8px solid var(--gold); box-shadow:0 10px 30px rgba(0,0,0,.35); }
+.box h1 { margin:6px 0 0; color:var(--main); font-size:26px; }
+.box p { margin:0 0 14px; color:#6b7f7d; letter-spacing:1px; text-transform:uppercase; font-size:13px; }
+.box label { text-align:left; font-size:14px; margin:2px 0; }
+.box button { margin:12px 0 6px; padding:11px; font-size:16px; }
+.box a { font-size:14px; }
+.team { margin-top:16px; padding-top:12px; border-top:1px solid var(--line); font-size:14px; line-height:1.7; }
+.team b { color:var(--main); }
+
+/* ===== TOP BAR AND SIDE MENU ===== */
+header { position:sticky; top:0; z-index:3; display:flex; gap:10px; align-items:center; padding:10px 14px; background:linear-gradient(90deg, var(--dark), var(--main)); color:#fff; border-bottom:4px solid var(--gold); }
+header b { font-size:18px; }
+header input { flex:1; min-width:0; border:0; }
+header button { background:rgba(255,255,255,.15); }
+header button:hover { background:var(--gold); color:#000; }
 header > button:first-child { display:none; }
 
-/* Mobile and tablet */
+nav { position:fixed; top:66px; bottom:0; width:210px; overflow-y:auto; background:var(--card); border-right:1px solid var(--line); padding-top:6px; }
+nav button { display:block; width:100%; margin:0; padding:11px 16px; text-align:left; background:none; color:var(--text); border-radius:0; border-left:4px solid transparent; transform:none; }
+nav button:hover { background:var(--bg); }
+nav button.active { background:var(--gold); color:#000; font-weight:bold; border-left-color:var(--dark); }
+
+/* ===== PAGE CONTENT ===== */
+main { margin-left:210px; padding:22px; max-width:1100px; }
+main h2 { color:var(--main); margin-top:0; }
+main h3 { color:var(--main); margin:18px 0 8px; }
+body.dark main h2, body.dark main h3 { color:var(--gold); }
+
+.grid { display:grid; grid-template-columns:repeat(auto-fit, minmax(190px, 1fr)); gap:14px; margin-bottom:16px; }
+.card { background:var(--card); padding:16px; border-radius:12px; border-left:5px solid var(--gold); margin-bottom:12px; box-shadow:var(--shadow); }
+.card h2 { margin:6px 0; font-size:30px; }
+.card h3 { margin:0 0 8px; }
+/* The welcome card (the one that has the profile picture) */
+.card:has(.avatar) { display:flex; align-items:center; gap:18px; color:#fff; background:linear-gradient(120deg, var(--main), var(--dark)); }
+.card:has(.avatar) h2 { color:#fff; font-size:26px; }
+.avatar { position:relative; flex:none; width:90px; height:90px; margin-bottom:8px; border-radius:50%; background:var(--gold); overflow:hidden; font:bold 40px/90px Georgia; text-align:center; color:#000; border:4px solid #fff; }
+.avatar img { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; }
+
+.scroll { overflow-x:auto; border-radius:12px; box-shadow:var(--shadow); margin-bottom:16px; }
+table { width:100%; border-collapse:collapse; background:var(--card); }
+th { background:var(--main); color:#fff; }
+th, td { padding:10px 12px; border-bottom:1px solid var(--line); text-align:left; }
+tr:nth-child(even) td { background:rgba(15,92,86,.06); }
+td:first-child { font-weight:600; }
+
+progress { width:100%; height:12px; accent-color:var(--main); }
+textarea { width:100%; min-height:90px; }
+
+/* ===== MOBILE AND TABLET ===== */
 @media (max-width:800px) {
   header { flex-wrap:wrap; }
   header > button:first-child { display:block; }
   header b { flex:1; }
   header input { order:5; flex-basis:100%; }
-  nav { display:none; top:0; z-index:2; }
+  nav { display:none; top:0; z-index:4; }
   nav.open { display:block; }
   main { margin-left:0; padding:12px; }
+  .card:has(.avatar) { flex-direction:column; text-align:center; }
 }
-@media print { header, nav, button { display:none !important; } main { margin:0; } }
 
-/* Profile picture: gold circle with initial, photo covers it when it exists */
-.avatar { position:relative; width:90px; height:90px; border-radius:50%; background:var(--gold); overflow:hidden; font:bold 40px/90px Georgia; text-align:center; color:#000; margin-bottom:8px; }
-.avatar img { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; }
-/* Project creators list on the login page */
-.team { margin-top:14px; padding-top:10px; border-top:1px solid var(--line); font-size:14px; line-height:1.6; }
+/* ===== PRINT ===== */
+@media print { header, nav, button { display:none !important; } main { margin:0; } }
